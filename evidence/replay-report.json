@@ -1,0 +1,257 @@
+{
+  "pin": {
+    "sha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+    "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c",
+    "builtAt": "2026-12-25T20:05:11.720Z",
+    "sourceDigest": "89a8c4f185b79a4248b513b7c4491d6c7d7e276bdfb7cd3c3e4c7c369ac37a66"
+  },
+  "rule_retrieval": {
+    "FORMAT": {
+      "query": "WAVEFORMATCHECK",
+      "object_id": "sha256-37cda2223e945624e95d925348b4319d10ad956f1d23bbe41efcdc90afe5c9d7",
+      "receipt_id": "qr_73b3bbdf12744c1eb6bf5012",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_73b3bbdf12744c1eb6bf5012",
+        "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+        "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-9cd475f3c153457f68a46871e98a308711973c0cf093b3d825ff10f6cb13ddf2",
+        "pack": {
+          "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+          "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c"
+        }
+      },
+      "source": "skills/wave-format/SKILL.md"
+    },
+    "INTEGRITY": {
+      "query": "WAVEINTEGRITYCHECK",
+      "object_id": "sha256-3ec1c616ee7f48aba4d5ff73f5228e9f81d9c4da47474759b1594a15838193bf",
+      "receipt_id": "qr_ef72f0cbb656409bb5640f61",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_ef72f0cbb656409bb5640f61",
+        "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+        "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-7ec90110055749a6880de0d8b0b4c4b2aad2bcc25e39d838fb5ff90965be5ae3",
+        "pack": {
+          "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+          "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c"
+        }
+      },
+      "source": "skills/wave-integrity/SKILL.md"
+    },
+    "AMPLITUDE": {
+      "query": "WAVEAMPLITUDECHECK",
+      "object_id": "sha256-57f7badaa69dc279432944072d604cbc3322167090085a97445250525f3ba88f",
+      "receipt_id": "qr_2f2dd82fafaa4a88a1fd2242",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_2f2dd82fafaa4a88a1fd2242",
+        "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+        "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-198e96cd63915eca8fead764f3fdf73719660544ca52aa7f40faabfcb1412eb6",
+        "pack": {
+          "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+          "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c"
+        }
+      },
+      "source": "skills/wave-amplitude/SKILL.md"
+    },
+    "DURATION": {
+      "query": "WAVEDURATIONCHECK",
+      "object_id": "sha256-30b832ed7a02547cb7f304625138e364dec28f354256c39271ecbfac1841b085",
+      "receipt_id": "qr_43ed6fe6d8254d178183d984",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_43ed6fe6d8254d178183d984",
+        "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+        "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-20a96cbd5b4d04957a26db4d1fc5f4c09fc646047dead522c3e08b9293e8a92d",
+        "pack": {
+          "byteSha256": "8a25752f18566ead2c14ceee48ffc3df10a5215080d37af57c7562bc0222591b",
+          "stateRoot": "sha256-c4f887a22d1f5c542ae86406f5a707e8c088fbc5397638b89da37cd1101cf88c"
+        }
+      },
+      "source": "skills/wave-duration/SKILL.md"
+    }
+  },
+  "synthetic_demos": {
+    "clean": {
+      "sha256": "8ffb606e6c57e5398f3050f753accafe6d0d90f30472a75e73b31f8ccc1c5dd0",
+      "checks": {
+        "rate": 48000,
+        "channels": 2,
+        "sample_width": 2,
+        "declared_frames": 4800,
+        "actual_pcm_bytes": 19200,
+        "expected_pcm_bytes": 19200,
+        "duration": 0.1,
+        "full_scale_hits": 0,
+        "nonzero_samples": 9600
+      },
+      "findings": [],
+      "contract": {
+        "rate": 48000,
+        "channels": 2,
+        "min_seconds": 0.1,
+        "max_seconds": 2.0,
+        "sample_width": 2
+      },
+      "decision": "CONTRACT_CHECKS_PASS"
+    },
+    "wrong_rate": {
+      "sha256": "67f99e983e981e5bc1f844f95b34e634d3e7ce39048acbba17010fe7ff98d96a",
+      "checks": {
+        "rate": 44100,
+        "channels": 2,
+        "sample_width": 2,
+        "declared_frames": 4800,
+        "actual_pcm_bytes": 19200,
+        "expected_pcm_bytes": 19200,
+        "duration": 0.10884353741496598,
+        "full_scale_hits": 0,
+        "nonzero_samples": 9600
+      },
+      "findings": [
+        {
+          "code": "FORMAT_MISMATCH",
+          "rule": "WAVEFORMATCHECK",
+          "rule_receipt": "qr_73b3bbdf12744c1eb6bf5012"
+        }
+      ],
+      "contract": {
+        "rate": 48000,
+        "channels": 2,
+        "min_seconds": 0.1,
+        "max_seconds": 2.0,
+        "sample_width": 2
+      },
+      "decision": "HOLD"
+    },
+    "silent": {
+      "sha256": "3ac1bdf363578593c029ce12bf607ba277901c9c959ad7fed11b05d0edaadb06",
+      "checks": {
+        "rate": 48000,
+        "channels": 2,
+        "sample_width": 2,
+        "declared_frames": 4800,
+        "actual_pcm_bytes": 19200,
+        "expected_pcm_bytes": 19200,
+        "duration": 0.1,
+        "full_scale_hits": 0,
+        "nonzero_samples": 0
+      },
+      "findings": [
+        {
+          "code": "DIGITAL_SILENCE",
+          "rule": "WAVEAMPLITUDECHECK",
+          "rule_receipt": "qr_2f2dd82fafaa4a88a1fd2242"
+        }
+      ],
+      "contract": {
+        "rate": 48000,
+        "channels": 2,
+        "min_seconds": 0.1,
+        "max_seconds": 2.0,
+        "sample_width": 2
+      },
+      "decision": "HOLD"
+    },
+    "full_scale": {
+      "sha256": "1e3234d0bf80fe84a21d79fa98b84e86c86ce739dabef5077a22088a0cdb27d8",
+      "checks": {
+        "rate": 48000,
+        "channels": 2,
+        "sample_width": 2,
+        "declared_frames": 4800,
+        "actual_pcm_bytes": 19200,
+        "expected_pcm_bytes": 19200,
+        "duration": 0.1,
+        "full_scale_hits": 9600,
+        "nonzero_samples": 9600
+      },
+      "findings": [
+        {
+          "code": "FULL_SCALE_HITS",
+          "rule": "WAVEAMPLITUDECHECK",
+          "rule_receipt": "qr_2f2dd82fafaa4a88a1fd2242"
+        }
+      ],
+      "contract": {
+        "rate": 48000,
+        "channels": 2,
+        "min_seconds": 0.1,
+        "max_seconds": 2.0,
+        "sample_width": 2
+      },
+      "decision": "HOLD"
+    },
+    "too_short": {
+      "sha256": "fcbf84ebbeeba03dd0fbcc3acbfdbdac95230f271b1a3456364f689fd6261199",
+      "checks": {
+        "rate": 48000,
+        "channels": 2,
+        "sample_width": 2,
+        "declared_frames": 100,
+        "actual_pcm_bytes": 400,
+        "expected_pcm_bytes": 400,
+        "duration": 0.0020833333333333333,
+        "full_scale_hits": 0,
+        "nonzero_samples": 200
+      },
+      "findings": [
+        {
+          "code": "DURATION_OUTSIDE_CONTRACT",
+          "rule": "WAVEDURATIONCHECK",
+          "rule_receipt": "qr_43ed6fe6d8254d178183d984"
+        }
+      ],
+      "contract": {
+        "rate": 48000,
+        "channels": 2,
+        "min_seconds": 0.1,
+        "max_seconds": 2.0,
+        "sample_width": 2
+      },
+      "decision": "HOLD"
+    }
+  },
+  "tampered_image_rejected": true,
+  "note": "Receipt verifies retrieval integrity only. The checker independently evaluates file metadata and PCM samples."
+}

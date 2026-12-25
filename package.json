@@ -1,0 +1,12 @@
+{
+  "name": "wave-handoff-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@knolo/cli": "6.2.13",
+    "@knolo/box": "0.1.4",
+    "@knolo/mcp": "0.2.6"
+  },
+  "license": "Apache-2.0"
+}

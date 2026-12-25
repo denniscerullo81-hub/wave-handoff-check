@@ -1,0 +1,15 @@
+test_channels (test_wavecheck.Check.test_channels) ... ok
+test_duration (test_wavecheck.Check.test_duration) ... ok
+test_full (test_wavecheck.Check.test_full) ... ok
+test_good (test_wavecheck.Check.test_good) ... ok
+test_hash_changes (test_wavecheck.Check.test_hash_changes) ... ok
+test_invalid (test_wavecheck.Check.test_invalid) ... ok
+test_rate (test_wavecheck.Check.test_rate) ... ok
+test_silence (test_wavecheck.Check.test_silence) ... ok
+test_truncate (test_wavecheck.Check.test_truncate) ... ok
+test_width (test_wavecheck.Check.test_width) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.020s
+
+OK
